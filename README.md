@@ -1,132 +1,253 @@
-# 🚀 Olá, eu sou o Ismael Pereira!
+<!-- =========================================================================     PERFIL GITHUB — ISMAEL PEREIRA (@ismapereira)     ========================================================================= -->
 
+<!-- Banner Superior Dinâmico (Capsule Render SVG) -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ismapereira/ismapereira/main/73b30af8-2119-4908-9bfa-a3aa4341cd97.png" alt="Banner Ismael Pereira" width="100%" style="border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.15);">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=200&section=header&text=Ismael%20Pereira&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20PHP%20MVC%20%E2%80%A2%20TypeScript%20%E2%80%A2%20Vue%20%E2%80%A2%20React%20%E2%80%A2%20AI&descAlignY=60&descSize=15&animation=fadeIn"
+    alt="Banner Ismael Pereira — Fullstack Developer"
+    width="100%"
+  />
 </p>
 
+<!-- Subtítulo Animado com Efeito de Digitação (Readme Typing SVG) -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/ismael-pereira-feitosa-ba2aa91a9/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  <a href="https://ismaelpereira.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Fullstack+Developer+%E2%80%A2+PHP+8+MVC+%26+TypeScript;Criador+do+Gestart+SaaS+%E2%80%A2+Green+Air+%E2%80%A2+FootManager;Tailwind+CSS+v4+%E2%80%A2+Vue.js+%E2%80%A2+React+%E2%80%A2+Alpine.js+%E2%80%A2+Astro;Docker+%E2%80%A2+Linux+VPS+%E2%80%A2+Prompt+Engineering+%26+UI%2FUX"
+      alt="Especialidades de Ismael Pereira"
+    />
+  </a>
+</p>
+
+<!-- Barra de Contatos, Portfólio e Contador de Visitas -->
+<p align="center">
+  <a href="https://ismaelpereira.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio Oficial" />
+  </a>
+  <a href="https://www.linkedin.com/in/ismael-pereira-feitosa-ba2aa91a9/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/_ismapereira/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="mailto:ismaelpf15@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=ismapereira&label=Views&color=5f5fc4&style=for-the-badge" alt="Views">
+  <img src="https://komarev.com/ghpvc/?username=ismapereira&label=Views&color=5f5fc4&style=for-the-badge" alt="Contador de Visitas" />
+</p>
+
+<!-- Arte Principal do Perfil (mantida do repositório ismapereira/ismapereira) -->
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/ismapereira/ismapereira/main/73b30af8-2119-4908-9bfa-a3aa4341cd97.png"
+    alt="Ilustração Dev — Ismael Pereira"
+    width="620"
+  />
 </p>
 
 ---
 
 ### 🌟 Sobre Mim
 
-Sou um desenvolvedor fullstack focado em construir soluções robustas, rápidas e visualmente refinadas. Atuo no suporte técnico de um **provedor de internet**, o que me garante uma base sólida em infraestrutura, redes, tráfego de dados e resolução ágil de problemas.
+Sou um desenvolvedor **Fullstack** baseado em **Feira de Santana – BA**, focado em construir sistemas web, aplicações desktop e soluções sob medida com arquitetura limpa, alta performance e acabamento visual refinado. Atuo no suporte técnico de um **provedor de internet**, o que me proporciona domínio prático em redes, infraestrutura, servidores **Linux/VPS** e resolução ágil de incidentes.
 
-No desenvolvimento de software, meu foco é arquitetar sistemas web complexos e aplicativos modernos, unindo arquiteturas limpas no backend com experiências de uso extremamente fluidas no frontend, com foco em impacto comercial e social.
-
-* 🎨 **Designer Visual:** Sólida experiência com **Adobe Photoshop** aplicado à criação e personalização de interfaces premium (UI/UX).
-* ⚙️ **Desenvolvimento Fullstack:** Especializado na criação de sistemas web completos no padrão **MVC (Model-View-Controller)**, priorizando arquiteturas eficientes orientadas a objetos, seguras, escaláveis e de alta performance.
-* 🤖 **Prompt Engineering & IA:** Entusiasta na aplicação e elaboração de prompts para otimizar fluxos de desenvolvimento e integrar inteligência artificial no dia a dia operacional.
+- ⚙️ **Arquitetura & Backend:** Desenvolvimento de sistemas em **PHP 8.2+ (MVC orientado a objetos)**, **TypeScript**, bancos relacionais (**MySQL/MariaDB**, **SQLite**), **Supabase**, **Redis** e deploy conteinerizado com **Docker**.
+- 🎨 **Frontend & UI/UX:** Interfaces modernas com **Tailwind CSS v4**, **Vue.js**, **React**, **Alpine.js**, **Astro** e **Vite**, combinadas com experiência sólida em **Adobe Photoshop** para identidade visual.
+- 🤖 **IA Aplicada & Produtividade:** Criação de prompts estruturados, fluxos assistidos por IA (**Gemini / Antigravity**) e automação para acelerar entregas reais para microempreendedores e projetos open-source.
 
 ---
 
-### 🛠️ Tecnologias, Frameworks & Ferramentas
+### 🛠️ Stack Tecnológica & Ferramentas
 
-Minha stack de desenvolvimento é selecionada para garantir máxima flexibilidade, reatividade e independência de frameworks pesados de mercado:
-
-#### 🔹 Desenvolvimento Frontend & Reatividade
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
-  <img src="https://img.shields.io/badge/Alpine.js-8BC0D0?style=for-the-badge&logo=alpine.js&logoColor=white" alt="Alpine.js" />
-  <img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=progressive-web-apps&logoColor=white" alt="Progressive Web Apps" />
-  <img src="https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white" alt="Astro" />
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+<!-- Grade vetorial adaptativa (muda automaticamente entre tema escuro e claro do GitHub) -->
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://skillicons.dev/icons?i=php,ts,js,html,css,tailwind,react,vue,astro,alpinejs,vite,electron,flutter,dart,mysql,sqlite,supabase,redis,docker,linux,git,githubactions,vscode,ps&perline=12&theme=dark"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://skillicons.dev/icons?i=php,ts,js,html,css,tailwind,react,vue,astro,alpinejs,vite,electron,flutter,dart,mysql,sqlite,supabase,redis,docker,linux,git,githubactions,vscode,ps&perline=12&theme=light"
+    />
+    <img
+      src="https://skillicons.dev/icons?i=php,ts,js,html,css,tailwind,react,vue,astro,alpinejs,vite,electron,flutter,dart,mysql,sqlite,supabase,redis,docker,linux,git,githubactions,vscode,ps&perline=12&theme=dark"
+      alt="Stack Tecnológica de Ismael Pereira"
+    />
+  </picture>
 </p>
 
-#### 🔹 Desenvolvimento Backend & Mobile
-<p align="left">
-  <img src="https://img.shields.io/badge/PHP_8.x_(MVC)-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP MVC" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-</p>
-
-#### 🔹 Bibliotecas Integradas & Serviços
-<p align="left">
-  <img src="https://img.shields.io/badge/Leaflet-77B300?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet" />
-  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chart.js&logoColor=white" alt="Chart.js" />
-  <img src="https://img.shields.io/badge/GitHub_Actions_(CI/CD)-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-</p>
-
-#### 🔹 Design & Ferramentas
-<p align="left">
-  <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=white" alt="Adobe Photoshop" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+<!-- Bibliotecas e tecnologias complementares que não possuem ícone no skillicons.dev -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet" />
+  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js" />
   <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini AI" />
+  <img src="https://img.shields.io/badge/PWA_Ready-5A0FC8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Progressive Web Apps" />
 </p>
 
 ---
 
-### 📂 Projetos em Destaque
+### 🚀 Projetos em Destaque
 
-#### 💎 **Sistema Gestart (SaaS de Gestão Empresarial)**
-Um ecossistema comercial robusto construído sob medida para a gestão e otimização de micro e pequenas empresas de ponta a ponta.
-* **Arquitetura Pura:** Desenvolvido em **PHP 8.1+ MVC** orientado a objetos, sem sobrecarga de frameworks pesados, rodando com extrema performance e isolamento de banco via **Multi-Tenancy**.
-* **Frontend Ultramoderno:** Interface premium responsiva com **Tailwind CSS v4** e comportamento ultra-reativo via **Alpine.js** (sem a necessidade de pesados scripts SPA).
-* **Recursos Avançados:** 
-  * Geração dinâmica de orçamentos e relatórios financeiros em **PDF (White-Label)** via servidor.
-  * Dashboards interativas de inteligência de negócios com **Chart.js** e agenda de compromissos integrada via **FullCalendar**.
-  * Blindagem robusta de segurança contra CSRF, XSS (Sanitização), SQL Injection (PDO) e Device Session Lock.
-  * Suporte a PWA nativo (Progressive Web App) instalável.
+<!-- Cards dinâmicos ao vivo dos repositórios públicos (via GitHub Stats Extended) -->
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://github.com/ismapereira/green-air" target="_blank" rel="noopener noreferrer">
+          <img
+            src="https://github-stats-extended.vercel.app/api/pin/?username=ismapereira&repo=green-air&theme=tokyonight&hide_border=true&border_radius=10"
+            alt="Repositório Green Air"
+          />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://github.com/ismapereira/FootManager" target="_blank" rel="noopener noreferrer">
+          <img
+            src="https://github-stats-extended.vercel.app/api/pin/?username=ismapereira&repo=FootManager&theme=tokyonight&hide_border=true&border_radius=10"
+            alt="Repositório FootManager"
+          />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://github.com/ismapereira/Instituto-Parqul-ndia" target="_blank" rel="noopener noreferrer">
+          <img
+            src="https://github-stats-extended.vercel.app/api/pin/?username=ismapereira&repo=Instituto-Parqul-ndia&theme=tokyonight&hide_border=true&border_radius=10"
+            alt="Repositório Instituto Parquelândia"
+          />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://github.com/ismapereira/NebulaXR" target="_blank" rel="noopener noreferrer">
+          <img
+            src="https://github-stats-extended.vercel.app/api/pin/?username=ismapereira&repo=NebulaXR&theme=tokyonight&hide_border=true&border_radius=10"
+            alt="Repositório NebulaXR"
+          />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
 
-#### 🌳 **Green Air (Georreferenciamento Urbano)**
-Uma plataforma colaborativa open-source voltada para o mapeamento, identificação e monitoramento de árvores urbanas, disponibilizando dados abertos para uso acadêmico e institucional.
-* **Geolocalização Avançada:** Mapa interativo em tempo real alimentado por **Leaflet 1.9** com sistema de **MarkerCluster** de alta performance para renderizar múltiplos marcadores geograficamente.
-* **Visualização de Dados:** Dashboard pública com análise estatística em gráficos dinâmicos de distribuição de espécies com **Chart.js 4**.
-* **Arquitetura Robusta:** Back-end estruturado em **PHP 8.x MVC puro** com autoload PSR-4 (Composer), utilizando **Repository Pattern** para isolamento de queries SQL e **Service Layer** para desacoplamento de lógica de negócio.
-* **Vite & Tailwind CSS v4:** Fluxo frontend ágil com build automatizado de CSS e JS nativos.
+<!-- Detalhamento técnico recolhível para manter o perfil limpo e escaneável -->
+<details>
+  <summary><b>📋 Ver detalhes arquiteturais dos projetos principais (incluindo Gestart SaaS)</b></summary>
+  <br />
+
+  #### 💎 **Sistema Gestart — SaaS de Gestão Empresarial (Privado / Produção)**
+  Plataforma completa criada sob medida para a gestão de micro e pequenas empresas de ponta a ponta.
+  - **Backend & Infra:** PHP 8.2+ MVC orientado a objetos, isolamento **Multi-Tenancy**, MariaDB, Redis e containers **Docker** em VPS Linux com hardening de segurança.
+  - **Frontend & UX:** **Tailwind CSS v4**, reatividade leve com **Alpine.js**, dashboards com **Chart.js**, agenda com **FullCalendar** e suporte **PWA**.
+  - **Segurança & Recursos:** Geração de orçamentos/relatórios PDF White-Label (**DomPDF**), proteção CSRF, sanitização anti-XSS, PDO Prepared Statements e Device Session Lock.
+
+  #### 🌳 **Green Air — Georreferenciamento Urbano (Open-Source)**
+  Plataforma colaborativa para mapeamento, catalogação e monitoramento de árvores urbanas com gamificação e dados abertos.
+  - **Stack:** PHP 8.x MVC (PSR-4, Repository Pattern, Service Layer), **Leaflet 1.9 + MarkerCluster**, **Chart.js 4**, **Vite** e **Tailwind CSS v4**.
+
+  #### ⚽ **FootManager — Jogo Desktop de Gerenciamento de Futebol**
+  Simulador offline de futebol com ritmo ágil, motor orientado a dados, sistema de patches extensível e 10 países / 15 divisões.
+  - **Stack:** **TypeScript**, **React**, **Vite**, **Tailwind CSS**, **Electron** e **SQLite**.
+
+  #### 🌱 **Instituto Parquelândia & 🧪 NebulaXR**
+  - **Instituto Parquelândia:** Plataforma web de impacto social construída em **Vue.js** com foco em responsividade e acessibilidade.
+  - **NebulaXR:** Laboratório de interface moderna em **TypeScript** explorando fluxos de desenvolvimento assistidos por **Gemini AI**.
+</details>
 
 ---
 
 ### 🏆 Troféus do GitHub
 
+<!-- Endpoint corrigido: github-trophies.vercel.app filtrando apenas os 8 troféus conquistados (grade simétrica 4x2) -->
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ismapereira&theme=tokyonight&margin-w=15&no-frame=true&column=7" alt="Troféus GitHub" />
+  <img
+    src="https://github-trophies.vercel.app/?username=ismapereira&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&margin-h=10&column=4&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C"
+    alt="Troféus do GitHub de Ismael Pereira"
+  />
 </p>
 
 ---
 
-### 📊 Estatísticas & Desempenho
+### 📊 Estatísticas, Linguagens & Atividade
 
+<!-- Card panorâmico de detalhes + gráfico de área das contribuições do último ano -->
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ismapereira&theme=tokyonight"
+    alt="Resumo do Perfil e Gráfico de Contribuições Anuais"
+    width="100%"
+  />
+</p>
+
+<!-- Cards de Estatísticas Gerais e Top Linguagens (corrigidos via GitHub Stats Extended) -->
 <div align="center">
-  <table border="0">
+  <table>
     <tr>
       <td width="50%" align="center">
-        <img height="180em" src="https://github-readme-stats-rickstaa.vercel.app/api?username=ismapereira&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=8" alt="Estatísticas Gerais" />
+        <img
+          height="175"
+          src="https://github-stats-extended.vercel.app/api?username=ismapereira&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&border_radius=10&locale=pt-br"
+          alt="Estatísticas Gerais no GitHub"
+        />
       </td>
       <td width="50%" align="center">
-        <img height="180em" src="https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=ismapereira&layout=compact&theme=tokyonight&border_radius=8" alt="Linguagens Mais Utilizadas" />
+        <img
+          height="175"
+          src="https://github-stats-extended.vercel.app/api/top-langs/?username=ismapereira&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&locale=pt-br"
+          alt="Linguagens Mais Utilizadas"
+        />
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <img
+          height="175"
+          src="https://streak-stats.demolab.com?user=ismapereira&theme=tokyonight&hide_border=true&border_radius=10&locale=pt_BR"
+          alt="Sequência de Contribuições no GitHub"
+        />
+      </td>
+      <td width="50%" align="center">
+        <img
+          height="175"
+          src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ismapereira&theme=tokyonight&utcOffset=-3"
+          alt="Horários de Maior Produtividade (UTC-3)"
+        />
       </td>
     </tr>
   </table>
-  
-  <br>
-  
-  <img src="https://streak-stats.demolab.com?user=ismapereira&theme=tokyonight&hide_border=true&locale=pt_BR" alt="GitHub Streak" width="100%" style="border-radius: 8px;" />
 </div>
+
+### 🐍 Gráfico de Contribuições Animado
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ismapereira/ismapereira/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ismapereira/ismapereira/output/github-snake.svg" />
+    <img alt="Animação Snake das Contribuições no GitHub" src="https://raw.githubusercontent.com/ismapereira/ismapereira/output/github-snake-dark.svg" />
+  </picture>
+</p>
+-->
 
 ---
 
 ### 🌌 Meu Foco Atual
 
-* 🧠 Integrações avançadas de **APIs de Inteligência Artificial** com sistemas PHP MVC nativos.
-* 📦 Escalando sistemas modernos com **Supabase** no Backend e construindo aplicações nativas multiplataforma com **Flutter**.
-* ⚡ Aprimorando e refinando a performance analítica e escalabilidade de dados do **Gestart SaaS** e da plataforma **Green Air**.
-
----
+- 🧠 Integração de **APIs de IA** e engenharia de prompts em aplicações reais (**PHP MVC** e **TypeScript**).
+- 🐳 Evolução de infraestrutura **Docker + Linux VPS**, performance de banco de dados e segurança contínua no **Gestart SaaS**.
+- 🌍 Expansão do **Green Air** (gamificação e painel comunitário) e desenvolvimento do motor offline do **FootManager**.
 
 <p align="center">
   💡 <i>"Unindo arquitetura limpa, performance extrema e design de alta fidelidade para transformar ideias em soluções reais."</i> 🚀
+</p>
+
+<!-- Banner Inferior Dinâmico (Capsule Render SVG) -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0f172a&height=120&section=footer"
+    alt="Rodapé Decorativo"
+    width="100%"
+  />
 </p>
